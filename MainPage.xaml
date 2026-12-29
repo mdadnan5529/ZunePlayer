@@ -136,9 +136,9 @@
                     </Grid>
 
                     <!-- Classic flat circular white-outlined transport controls -->
-                    <StackPanel Grid.Row="3" Orientation="Horizontal" HorizontalAlignment="Center" Spacing="24">
+                    <StackPanel Grid.Row="3" Orientation="Horizontal" HorizontalAlignment="Center">
                         <Button Style="{StaticResource ZuneRoundButtonStyle}" Click="OnPrevClick" Content="&#xE892;" FontFamily="Segoe MDL2 Assets" FontSize="20" />
-                        <Button x:Name="PlayPauseButton" Style="{StaticResource ZuneRoundButtonStyle}" Width="64" Height="64" Click="OnPlayPauseClick" Content="&#xE768;" FontFamily="Segoe MDL2 Assets" FontSize="24" BorderBrush="{StaticResource ZuneAccentBrush}" />
+                        <Button x:Name="PlayPauseButton" Style="{StaticResource ZuneRoundButtonStyle}" Width="64" Height="64" Margin="24,0,24,0" Click="OnPlayPauseClick" Content="&#xE768;" FontFamily="Segoe MDL2 Assets" FontSize="24" BorderBrush="{StaticResource ZuneAccentBrush}" />
                         <Button Style="{StaticResource ZuneRoundButtonStyle}" Click="OnNextClick" Content="&#xE893;" FontFamily="Segoe MDL2 Assets" FontSize="20" />
                     </StackPanel>
                 </Grid>
