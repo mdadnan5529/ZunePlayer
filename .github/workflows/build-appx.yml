@@ -16,10 +16,16 @@ jobs:
         uses: microsoft/setup-msbuild@v2
 
       - name: Build ARM64 APPX package
+        shell: pwsh
         run: |
+          $sdkDir = "C:\Program Files (x86)\Windows Kits\10\UnionMetadata"
+          $sdk = Get-ChildItem -Path $sdkDir -Directory | Where-Object { $_.Name -match '^10\.0\.\d+\.\d+$' } | Sort-Object Name -Descending | Select-Object -First 1 -ExpandProperty Name
+          Write-Host "Using Windows SDK: $sdk"
           msbuild ZunePlayer.csproj `
             /p:Configuration=Release `
             /p:Platform=ARM64 `
+            /p:TargetPlatformVersion=$sdk `
+            /p:TargetPlatformMinVersion=10.0.10586.0 `
             /p:AppxBundle=Never `
             /p:UapAppxPackageBuildMode=SideloadOnly `
             /p:AppxPackageSigningEnabled=false
