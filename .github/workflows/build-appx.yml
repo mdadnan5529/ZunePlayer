@@ -22,6 +22,7 @@ jobs:
           $sdk = Get-ChildItem -Path $sdkDir -Directory | Where-Object { $_.Name -match '^10\.0\.\d+\.\d+$' } | Sort-Object Name -Descending | Select-Object -First 1 -ExpandProperty Name
           Write-Host "Using Windows SDK: $sdk"
           msbuild ZunePlayer.csproj `
+            /restore `
             /p:Configuration=Release `
             /p:Platform=ARM64 `
             /p:TargetPlatformVersion=$sdk `
