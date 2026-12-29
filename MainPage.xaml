@@ -32,10 +32,10 @@
                     </Grid.RowDefinitions>
 
                     <!-- Category switcher: songs | albums | artists | genres -->
-                    <StackPanel x:Name="CategoryList" Grid.Row="0" Orientation="Horizontal" Spacing="20" Margin="0,0,0,14">
-                        <TextBlock Text="songs" Tag="songs" FontSize="24" FontWeight="SemiBold" Foreground="{StaticResource ZuneAccentBrush}" Tapped="OnCategoryTapped" />
-                        <TextBlock Text="albums" Tag="albums" FontSize="24" FontWeight="Light" Foreground="{StaticResource ZuneTextSecondaryBrush}" Tapped="OnCategoryTapped" />
-                        <TextBlock Text="artists" Tag="artists" FontSize="24" FontWeight="Light" Foreground="{StaticResource ZuneTextSecondaryBrush}" Tapped="OnCategoryTapped" />
+                    <StackPanel x:Name="CategoryList" Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,14">
+                        <TextBlock Text="songs" Tag="songs" FontSize="24" FontWeight="SemiBold" Foreground="{StaticResource ZuneAccentBrush}" Margin="0,0,20,0" Tapped="OnCategoryTapped" />
+                        <TextBlock Text="albums" Tag="albums" FontSize="24" FontWeight="Light" Foreground="{StaticResource ZuneTextSecondaryBrush}" Margin="0,0,20,0" Tapped="OnCategoryTapped" />
+                        <TextBlock Text="artists" Tag="artists" FontSize="24" FontWeight="Light" Foreground="{StaticResource ZuneTextSecondaryBrush}" Margin="0,0,20,0" Tapped="OnCategoryTapped" />
                         <TextBlock Text="genres" Tag="genres" FontSize="24" FontWeight="Light" Foreground="{StaticResource ZuneTextSecondaryBrush}" Tapped="OnCategoryTapped" />
                     </StackPanel>
 
