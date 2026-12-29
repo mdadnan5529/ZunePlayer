@@ -26,7 +26,7 @@ jobs:
             /p:Configuration=Release `
             /p:Platform=ARM64 `
             /p:TargetPlatformVersion=$sdk `
-            /p:TargetPlatformMinVersion=10.0.10586.0 `
+            /p:TargetPlatformMinVersion=10.0.16299.0 `
             /p:AppxBundle=Never `
             /p:UapAppxPackageBuildMode=SideloadOnly `
             /p:AppxPackageSigningEnabled=false
