@@ -1,0 +1,72 @@
+<Application
+    x:Class="ZunePlayer.App"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    RequestedTheme="Dark">
+
+    <Application.Resources>
+        <!-- Classic Zune / Windows Phone 8.1 Metro Palette -->
+        <Color x:Key="ZuneBackgroundColor">#FF000000</Color>
+        <Color x:Key="ZuneSurfaceColor">#FF111111</Color>
+        <Color x:Key="ZuneAccentColor">#FFFF0097</Color>
+        <Color x:Key="ZuneAccentOrangeColor">#FFF09609</Color>
+        <Color x:Key="ZuneTextPrimaryColor">#FFFFFFFF</Color>
+        <Color x:Key="ZuneTextSecondaryColor">#FF999999</Color>
+        <Color x:Key="ZuneSubtleBorderColor">#FF333333</Color>
+
+        <SolidColorBrush x:Key="ZuneBackgroundBrush" Color="{StaticResource ZuneBackgroundColor}" />
+        <SolidColorBrush x:Key="ZuneSurfaceBrush" Color="{StaticResource ZuneSurfaceColor}" />
+        <SolidColorBrush x:Key="ZuneAccentBrush" Color="{StaticResource ZuneAccentColor}" />
+        <SolidColorBrush x:Key="ZuneTextPrimaryBrush" Color="{StaticResource ZuneTextPrimaryColor}" />
+        <SolidColorBrush x:Key="ZuneTextSecondaryBrush" Color="{StaticResource ZuneTextSecondaryColor}" />
+        <SolidColorBrush x:Key="ZuneSubtleBorderBrush" Color="{StaticResource ZuneSubtleBorderColor}" />
+
+        <!-- Zero-radius Metro typography -->
+        <Style x:Key="ZuneHeaderTitleStyle" TargetType="TextBlock">
+            <Setter Property="FontFamily" Value="Segoe WP Light, Segoe UI Light, Segoe UI" />
+            <Setter Property="FontSize" Value="64" />
+            <Setter Property="FontWeight" Value="Light" />
+            <Setter Property="Foreground" Value="{StaticResource ZuneTextPrimaryBrush}" />
+            <Setter Property="Margin" Value="18,4,0,-8" />
+        </Style>
+
+        <Style x:Key="ZunePivotHeaderStyle" TargetType="TextBlock">
+            <Setter Property="FontFamily" Value="Segoe WP SemiLight, Segoe UI" />
+            <Setter Property="FontSize" Value="28" />
+            <Setter Property="FontWeight" Value="Light" />
+        </Style>
+
+        <Style x:Key="ZuneCategoryItemStyle" TargetType="TextBlock">
+            <Setter Property="FontFamily" Value="Segoe WP SemiLight, Segoe UI" />
+            <Setter Property="FontSize" Value="34" />
+            <Setter Property="FontWeight" Value="Light" />
+            <Setter Property="Foreground" Value="{StaticResource ZuneTextPrimaryBrush}" />
+            <Setter Property="Margin" Value="0,6,0,6" />
+        </Style>
+
+        <!-- Flat circular white-outlined transport button (classic WP 8.1) -->
+        <Style x:Key="ZuneRoundButtonStyle" TargetType="Button">
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="BorderBrush" Value="White" />
+            <Setter Property="BorderThickness" Value="2" />
+            <Setter Property="Foreground" Value="White" />
+            <Setter Property="Width" Value="54" />
+            <Setter Property="Height" Value="54" />
+            <Setter Property="Padding" Value="0" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Grid>
+                            <Ellipse x:Name="Circle"
+                                     Fill="{TemplateBinding Background}"
+                                     Stroke="{TemplateBinding BorderBrush}"
+                                     StrokeThickness="2" />
+                            <ContentPresenter HorizontalAlignment="Center"
+                                              VerticalAlignment="Center" />
+                        </Grid>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Application.Resources>
+</Application>
